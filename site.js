@@ -67,4 +67,4 @@ document.addEventListener('keydown', (e) => {
         konamiIndex = 0;
         console.log("/secret.html");
     }
-});
+}); 
