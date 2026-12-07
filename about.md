@@ -5,7 +5,7 @@ im techy (also known as technoz3n), a high school student who has been messing w
 
 **now** i experiment with java, javascript, html, css, c++, and anything else, really! (also even though python is the easiest language some say, i still dont know it fully, probably because ive never had to write anything in it)
 
-i mostly just fork open-source projects or build hyper-specific utilities for my convienence (or yours, it depends)
+i mostly just fork open-source projects or build hyper-specific utilities for my convenience (or yours, it depends)
 
 ## games i like/have played
 ---
@@ -226,7 +226,7 @@ i don't appear to interpret every setback as a reason to abandon something
 **i want to improve.**
 
 
-my competitive drive is rooted partly in self-validation: proving to myself that i can reach a level of competence that i've established as your goal
+my competitive drive is rooted partly in self-validation: proving to myself that i can reach a level of competence that i've established as my goal
 
 ## my creative identity
 ---
@@ -401,7 +401,7 @@ creative
 - developing my own musical ability and expression
 - creating atmospheric game environments
 - developing a recognizable creative identity
-- making projects that reflect your personal interests
+- making projects that reflect my personal interests
 
 competitive
 - reaching higher cybergrind waves
