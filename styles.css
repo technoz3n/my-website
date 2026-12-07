@@ -61,6 +61,12 @@ a:hover {
 }
 
 .site-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.site-title-text {
     font-size: 24px;
     font-weight: 700;
     color: var(--text-main);
@@ -68,19 +74,32 @@ a:hover {
 }
 
 .sub-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     color: var(--accent);
     font-size: 13px;
     margin-top: 2px;
     letter-spacing: 0.5px;
 }
-
 .status-line {
-    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background: rgba(16, 13, 25, 0.72);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 4px;
+    margin-bottom: 12px;
+}
+.status-text {
+    padding: 12px;
     color: var(--text-dim);
     font-size: 13px;
 }
 
-.status-line span {
+.status-text span {
     color: var(--text-main);
 }
 

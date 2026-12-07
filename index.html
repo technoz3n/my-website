@@ -10,77 +10,30 @@
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Rubik:wght@500;600;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Rubik:wght@500;600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
 </head>
 
 <body>
     <div class="wrap">
-        <pre class="doodle">  /\_/\
- ( o.o ) 
-  > ^ <  <3</pre>
-        <div class="site-title">techy (technoz3n)</div>
+        <span class="site-title">
+            <div class="site-title-text">techy (technoz3n)</div>
+        </span>
         <div class="sub-title">tech, obsessions &amp; stupidity :3</div>
-        <div class="status-line">
-            my time is <span id="taskbar-clock">--:--</span>, i have spent <span id="days-since-2019">...</span> days
-            programming ^-^,
-            <span id="spotify-ticker">fetching data...</span>
-        </div>
         <nav>
-            <button class="nav-link active" onclick="switchTab('about')" id="btn-about">
-                <span class="nav-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-person-fill" viewBox="0 0 16 16">
-                        <path d="M3 14s-1 0-1-1 1-4 6-4 6 1 6 4-1 1-1 1zm5-6a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-                    </svg>
-                </span>
-                about
-            </button>
-
-            <button class="nav-link" onclick="switchTab('shrine')" id="btn-shrine">
-                <span class="nav-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-folder-fill" viewBox="0 0 16 16">
-                        <path
-                            d="M9.828 3h3.982a2 2 0 0 1 1.992 2.181l-.637 7A2 2 0 0 1 13.174 14H2.825a2 2 0 0 1-1.991-1.819l-.637-7a2 2 0 0 1 .342-1.31L.5 3a2 2 0 0 1 2-2h3.672a2 2 0 0 1 1.414.586l.828.828A2 2 0 0 0 9.828 3m-8.322.12q.322-.119.684-.12h5.396l-.707-.707A1 1 0 0 0 6.172 2H2.5a1 1 0 0 0-1 .981z" />
-                    </svg>
-                </span>
-                projects
-            </button>
-            <button class="nav-link" onclick="switchTab('log')" id="btn-log">
-                <span class="nav-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-book-fill" viewBox="0 0 16 16">
-                        <path
-                            d="M8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783" />
-                    </svg>
-                </span>
-                devlog
-            </button>
-            <button class="nav-link" onclick="switchTab('musicstats')" id="btn-musicstats">
-                <span class="nav-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-music-note-list" viewBox="0 0 16 16">
-                        <path d="M12 13c0 1.105-1.12 2-2.5 2S7 14.105 7 13s1.12 2 2.5 2 2.5.895 2.5 2" />
-                        <path fill-rule="evenodd" d="M12 3v10h-1V3z" />
-                        <path d="M11 2.82a1 1 0 0 1 .804-.98l3-.6A1 1 0 0 1 16 2.22V4l-5 1z" />
-                        <path fill-rule="evenodd"
-                            d="M0 11.5a.5.5 0 0 1 .5-.5H4a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5m0-4A.5.5 0 0 1 .5 7H8a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5m0-4A.5.5 0 0 1 .5 3H8a.5.5 0 0 1 0 1H.5a.5.5 0 0 1-.5-.5" />
-                    </svg>
-                </span>
-                music stats
-            </button>
-            <button class="nav-link" onclick="switchTab('nodes')" id="btn-nodes">
-                <span class="nav-icon">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
-                        class="bi bi-share-fill" viewBox="0 0 16 16">
-                        <path
-                            d="M11 2.5a2.5 2.5 0 1 1 .603 1.628l-6.718 3.12a2.5 2.5 0 0 1 0 1.504l6.718 3.12a2.5 2.5 0 1 1-.488.876l-6.718-3.12a2.5 2.5 0 1 1 0-3.256l6.718-3.12A2.5 2.5 0 0 1 11 2.5" />
-                    </svg>
-                </span>
-                socials
-            </button>
+            <button class="nav-link active" onclick="switchTab('about')" id="btn-about">about</button>
+            <button class="nav-link" onclick="switchTab('shrine')" id="btn-shrine">projects</button>
+            <button class="nav-link" onclick="switchTab('log')" id="btn-log">devlog</button>
+            <button class="nav-link" onclick="switchTab('musicstats')" id="btn-musicstats">music stats</button>
+            <button class="nav-link" onclick="switchTab('nodes')" id="btn-nodes">socials</button>
         </nav>
+        <div class="status-line">
+            <span class="status-text">my time is <span id="taskbar-clock">--:--</span>i have spent <span id="days-since-2019">...</span> days
+            programming ^-^,
+            <span id="spotify-ticker">fetching data...</span></span>
+        </div>
         <section id="view-about" class="active">
             <p>hello there, im techy (technoz3n), a high school student whos been messing with code, tech, and other
                 various things since 2019 (that was
