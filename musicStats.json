@@ -1,0 +1,39 @@
+{
+  "featured": {
+    "date": "november [11/16 - 11/21]",
+    "minutes": 874,
+    "toolShare": "29%",
+    "ninetiesMinutes": 328,
+    "note": "spent with artists like slaves on dope and tool",
+    "artists": [
+      "limp bizkit",
+      "rage against the machine",
+      "tool",
+      "the weeknd",
+      "deftones",
+      "pitchshifter",
+      "suicidal tendencies",
+      "heaven pierce her",
+      "dead kennedys",
+      "primer 55"
+    ]
+  },
+  "history": [
+    {
+      "date": "november [11/9 - 11/15]",
+      "minutes": 681,
+      "artists": [
+        "tool",
+        "deftones",
+        "limp bizkit",
+        "rage against the machine",
+        "heaven pierce her",
+        "primer 55",
+        "linkin park",
+        "the weeknd",
+        "pantera",
+        "a perfect circle"
+      ]
+    }
+  ]
+}

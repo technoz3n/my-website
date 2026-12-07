@@ -19,7 +19,7 @@
 <body>
     <div class="wrap">
         <span class="site-title">
-            <div class="site-title-text">techy (technoz3n)</div>
+            <div class="site-title-text">techy's site (or technoz3n)</div>
         </span>
         <div class="sub-title">tech, obsessions &amp; stupidity :3</div>
         <nav>
@@ -30,9 +30,9 @@
             <button class="nav-link" onclick="switchTab('nodes')" id="btn-nodes">socials</button>
         </nav>
         <div class="status-line">
-            <span class="status-text">my time is <span id="taskbar-clock">--:--</span>i have spent <span id="days-since-2019">...</span> days
-            programming ^-^,
-            <span id="spotify-ticker">fetching data...</span></span>
+            <span class="status-text">my time is <span id="currentTime">--:--</span> • i have spent <span
+                    id="days-since-2019">...</span> days programming • <span id="spotify-ticker">fetching
+                    data...</span></span>
         </div>
         <section id="view-about" class="active">
             <p>hello there, im techy (technoz3n), a high school student whos been messing with code, tech, and other
@@ -222,109 +222,27 @@
         <section id="view-musicstats" class="musicstats">
             <article class="music-week featured-week">
                 <div class="music-week-head">
-                    <span class="music-date">november [11/16 - 11/21]</span>
+                    <span class="music-date" id="music-date"></span>
                     <span class="music-kicker">weekly listening</span>
                 </div>
-                <div class="music-total"><span>874</span><small>minutes listened</small></div>
-                <div class="music-statline"><span>tool listening share</span><strong>29%</strong></div>
-                <div class="music-statline"><span>1990s artists</span><strong>328 min</strong></div>
-                <div class="music-subnote">spent with artists like slaves on dope and tool</div>
+
+                <div class="music-total">
+                    <span id="music-minutes"></span>
+                    <small>minutes listened</small>
+                </div>
+
+                <div id="music-statlines"></div>
+                <div id="music-subnote"></div>
                 <div class="music-chart-title">top artists this week</div>
-                <ol class="artist-ranking">
-                    <li><span class="artist-rank">01</span><span>limp bizkit</span></li>
-                    <li><span class="artist-rank">02</span><span>rage against the machine</span></li>
-                    <li><span class="artist-rank">03</span><span>tool</span></li>
-                    <li><span class="artist-rank">04</span><span>the weeknd</span></li>
-                    <li><span class="artist-rank">05</span><span>deftones</span></li>
-                    <li><span class="artist-rank">06</span><span>pitchshifter</span></li>
-                    <li><span class="artist-rank">07</span><span>suicidal tendencies</span></li>
-                    <li><span class="artist-rank">08</span><span>heaven pierce her</span></li>
-                    <li><span class="artist-rank">09</span><span>dead kennedys</span></li>
-                    <li><span class="artist-rank">10</span><span>primer 55</span></li>
-                </ol>
+                <ol class="artist-ranking" id="music-artists"></ol>
             </article>
-            <div class="music-history-heading"><span>listening history</span><span>older weeks</span></div>
-            <div class="music-history">
-                <article class="music-week history-week">
-                    <span class="music-date">november [11/9 - 11/15]</span>
-                    <strong class="history-total">681 minutes</strong>
-                    <ol class="history-artists">
-                        <li>tool</li>
-                        <li>deftones</li>
-                        <li>limp bizkit</li>
-                        <li>rage against the machine</li>
-                        <li>heaven pierce her</li>
-                        <li>primer 55</li>
-                        <li>linkin park</li>
-                        <li>the weeknd</li>
-                        <li>pantera</li>
-                        <li>a perfect circle</li>
-                    </ol>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">november [11/2 - 11/8]</span>
-                    <strong class="history-total">2,301 minutes</strong>
-                    <ol class="history-artists">
-                        <li>tool</li>
-                        <li>rage against the machine</li>
-                        <li>the weeknd</li>
-                        <li>limp bizkit</li>
-                        <li>heaven pierce her</li>
-                    </ol>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">october [10/26 - 11/1]</span>
-                    <strong class="history-total">2,881 minutes</strong>
-                    <ol class="history-artists">
-                        <li>the weeknd</li>
-                        <li>tool</li>
-                        <li>that handsome devil</li>
-                        <li>deftones</li>
-                        <li>pitchshifter</li>
-                    </ol>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">october [10/19 - 10/25]</span>
-                    <strong class="history-total">1,439 minutes</strong>
-                    <div class="history-note">362 minutes across these albums</div>
-                    <ol class="history-artists">
-                        <li>kiss land</li>
-                        <li>lateralus</li>
-                        <li>ultrakill: fraud</li>
-                    </ol>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">october [10/12 - 10/18]</span>
-                    <strong class="history-total">800 minutes</strong>
-                    <div class="history-note">226 minutes across these albums</div>
-                    <ol class="history-artists">
-                        <li>ultrakill: infinite hyperdeath</li>
-                        <li>lateralus</li>
-                        <li>undertow</li>
-                    </ol>
-                    <p class="history-extra">172 minutes more than the average fan with the weeknd</p>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">october [10/5 - 10/11]</span>
-                    <strong class="history-total">816 minutes</strong>
-                    <div class="history-note">deep in the 2000s · 307 minutes with artists such as tool</div>
-                    <p class="history-extra">three hours this week with tool</p>
-                </article>
-                <article class="music-week history-week">
-                    <span class="music-date">september [09/28 - 10/04]</span>
-                    <strong class="history-total">5,711 minutes</strong>
-                    <div class="history-note">monthly recap</div>
-                    <p class="history-extra">101 minutes listening to ULTRAKILL: FRAUD · replayed In Absentia ΛΟΓΟΣ 6
-                        times</p>
-                    <ol class="history-artists">
-                        <li>heaven pierce her</li>
-                        <li>tool</li>
-                        <li>deftones</li>
-                        <li>the weeknd</li>
-                        <li>pitchshifter</li>
-                    </ol>
-                </article>
+
+            <div class="music-history-heading">
+                <span>listening history</span>
+                <span>older weeks</span>
             </div>
+
+            <div class="music-history" id="music-history"></div>
         </section>
         <section id="view-nodes">
             <p class="socials-intro">where to find me around the web</p>
@@ -402,17 +320,9 @@
                 </a>
             </div>
         </section>
-        <div class="badges-strip">
-            <img src="img/badges/free.gif" alt="free">
-            <img src="img/badges/firefox3.gif" alt="firefox">
-            <img src="img/badges/transrights.jpg" alt="trans rights!">
-            <img src="img/badges/cs.gif" alt="ass counter strike player">
-            <img src="img/badges/anythingbut.gif" alt="anything but chrome!">
-            <img src="img/badges/classicgaming.gif" alt="og gamer">
-        </div>
         <footer>
-            <span>technoz3n :3</span>
-            <span>lifetime: <span class="days-2019-val">...</span> days</span>
+            <span></span>
+            <span>💖</span>
         </footer>
     </div>
     <script src="./oneko.js"></script>

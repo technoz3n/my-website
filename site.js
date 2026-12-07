@@ -27,14 +27,14 @@ async function fetchSpotifyLanyard() {
 }
 fetchSpotifyLanyard();
 setInterval(fetchSpotifyLanyard, 10000);
-function tickClock() {
-    const el = document.getElementById('taskbar-clock');
+function updateTime() {
+    const el = document.getElementById('currentTime');
     if (!el) return;
     const now = new Date();
     el.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
 }
-tickClock();
-setInterval(tickClock, 1000);
+updateTime();
+setInterval(updateTime, 1000);
 function switchTab(tabId) {
     ['about', 'shrine', 'log', 'nodes', 'musicstats'].forEach(t => {
         const view = document.getElementById(`view-${t}`);
@@ -68,3 +68,17 @@ document.addEventListener('keydown', (e) => {
         console.log("/secret.html");
     }
 }); 
+async function loadMusicStats() {
+    const res = await fetch('./musicStats.json');
+    if (!res.ok) throw new Error('aw, failed to load music stats');
+    const stats = await res.json();
+    document.getElementById('music-date').textContent = stats.featured.date;
+    document.getElementById('music-minutes').textContent = stats.featured.minutes;
+    document.getElementById('music-artists').innerHTML =
+        stats.featured.artists
+            .map((artist, i) =>
+                `<li><span class="artist-rank">${String(i + 1).padStart(2, '0')}</span><span>${artist}</span></li>`
+            )
+            .join('');
+}
+loadMusicStats().catch(console.error);
