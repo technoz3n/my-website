@@ -26,7 +26,7 @@ body {
     background-size: cover;
     color: var(--text-main);
     font-family: var(--font-main);
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 500;
     line-height: 1.7;
     padding: 16px 24px 28px;
@@ -45,7 +45,7 @@ a:hover {
 }
 
 .wrap {
-    max-width: 780px;
+    max-width: 1280px;
     margin: 0 auto;
 }
 
@@ -87,13 +87,13 @@ a:hover {
     align-items: center;
     width: 100%;
     background: rgba(16, 13, 25, 0.72);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    padding: 4px;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    padding: 2px;
     margin-bottom: 12px;
 }
 .status-text {
-    padding: 12px;
+    padding: 4px;
     color: var(--text-dim);
     font-size: 13px;
 }
@@ -158,7 +158,7 @@ h2 {
     font-size: 14px;
     color: var(--accent);
     letter-spacing: 0.5px;
-    margin: 24px 0 8px;
+    margin: 4px 0 4px;
     text-shadow: 0 0 6px var(--accent-glow);
 }
 
@@ -177,6 +177,14 @@ p {
 .taglist strong {
     color: var(--text-main);
     font-weight: 700;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: var(--purple-dark);
+  margin: 2px 0;
+  border-top: 2px dashed var(--purple-dark);
 }
 
 .projects-intro {
@@ -356,8 +364,6 @@ p {
 #view-about {
     width: 100%;
     background: rgba(16, 13, 25, 0.72);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
     padding: 16px;
 }
 
@@ -366,17 +372,30 @@ p {
     max-width: none;
 }
 
-#view-about h2 {
-    margin-top: 20px;
+#about-content {
+    width: 100%;
 }
 
-#view-about h2:first-child {
-    margin-top: 0;
+#about-content p {
+    max-width: none;
 }
 
-#view-about ul {
+#about-content h2 {
+    margin-top: 4px;
+}
+
+#about-content ul {
     padding-left: 20px;
     margin-left: 0;
+}
+
+#about-content ol {
+    padding-left: 20px;
+    margin-left: 0;
+}
+
+#about-content a {
+    color: var(--accent-color);
 }
 
 .social-icon {

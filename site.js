@@ -19,7 +19,7 @@ async function fetchSpotifyLanyard() {
             const s = data.data.spotify;
             ticker.textContent = `im listening to ${s.song.toLowerCase()} by ${s.artist.toLowerCase()} from ${s.album.toLowerCase()}!`;
         } else {
-            ticker.textContent = "im not listening to anything right now so that probably means im extra sad";
+            ticker.textContent = "im not listening to anything right now (check later!)";
         }
     } catch (err) {
         ticker.textContent = "im not awake or online or whatever";
@@ -154,3 +154,27 @@ async function loadMusicStats() {
     });
 }
 loadMusicStats().catch(console.error);
+async function loadAbout() {
+    const res = await fetch('./about.md');
+    if (!res.ok) throw new Error('aw, failed to load about.md');
+    let markdown = await res.text();
+    markdown = markdown.replace(
+        'daysSince2019',
+        daysSince(2019, 0, 1)
+    );
+    const html = marked.parse(markdown);
+    document.getElementById('about-content').innerHTML = html;
+    document.querySelectorAll('#about-content a[href="#socials"]').forEach(link => {
+        link.addEventListener('click', event => {
+            event.preventDefault();
+            switchTab('nodes');
+        });
+    });
+    document.querySelectorAll('#about-content a[href="#music"]').forEach(link => {
+        link.addEventListener('click', event => {
+            event.preventDefault();
+            switchTab('musicstats');
+        });
+    });
+}
+loadAbout().catch(console.error);
