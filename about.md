@@ -382,7 +382,7 @@ however, it can sometimes make it harder to distinguish:
 
 i think that distinction could be worth developing.
 
-9. what i want to achieve
+7. what i want to achieve
 i don't think my ambitions are limited to becoming good at a particular game or becoming a software developer
 there's a broader theme
 i want to become someone who can independently understand, create, modify, and master complicated things
@@ -420,7 +420,7 @@ i don't just want to accomplish things. i want to develop the ability to accompl
 
 the process matters to me.
 
-10. some contradictions i notice
+8. some contradictions i notice
 
 they're not necessarily flaws. they're tensions between different parts of myself
 
@@ -446,7 +446,7 @@ they're not necessarily flaws. they're tensions between different parts of mysel
 
 that's visible in my music preferences, software preferences, and gameplay philosophy
 
-11. how i think i behave around other people
+9. how i think i behave around other people
 
 i'm relatively reserved by default.
 - don't really enjoy unnecessary social interaction, but when something interests me, i can become very expressive
@@ -467,7 +467,7 @@ i'm relatively reserved by default.
 
 - i enjoy the process of thinking aloud and having someone follow the development of an idea with me
 
-12. my overall interpretation
+10. my overall interpretation
 if i had to condense everything into a single characterization, i'd describe myself as:
 
 the independent systems tinkerer
