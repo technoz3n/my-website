@@ -68,17 +68,89 @@ document.addEventListener('keydown', (e) => {
         console.log("/secret.html");
     }
 }); 
+/*
+a little note from me: optional fields for the stats include
+field | where | purpose
+stats | featured | additional rows
+note  | featured/history | smaller explanatory text
+extra | history | additional text beneath the artist list
+*/
 async function loadMusicStats() {
     const res = await fetch('./musicStats.json');
     if (!res.ok) throw new Error('aw, failed to load music stats');
     const stats = await res.json();
-    document.getElementById('music-date').textContent = stats.featured.date;
-    document.getElementById('music-minutes').textContent = stats.featured.minutes;
-    document.getElementById('music-artists').innerHTML =
-        stats.featured.artists
-            .map((artist, i) =>
-                `<li><span class="artist-rank">${String(i + 1).padStart(2, '0')}</span><span>${artist}</span></li>`
-            )
-            .join('');
+    const featured = stats.featured;
+    document.getElementById('music-date').textContent = featured.date;
+    document.getElementById('music-minutes').textContent = featured.minutes;
+    const statlines = document.getElementById('music-statlines');
+    statlines.replaceChildren();
+    (featured.stats || []).forEach(stat => {
+        const line = document.createElement('div');
+        line.className = 'music-statline';
+        const label = document.createElement('span');
+        label.textContent = stat.label;
+        const value = document.createElement('strong');
+        value.textContent = stat.value;
+        line.append(label, value);
+        statlines.appendChild(line);
+    });
+    const subnote = document.getElementById('music-subnote');
+    subnote.replaceChildren();
+    if (featured.note) {
+        const note = document.createElement('div');
+        note.className = 'music-subnote';
+        note.textContent = featured.note;
+        subnote.appendChild(note);
+    }
+    const artists = document.getElementById('music-artists');
+    artists.replaceChildren();
+    featured.artists.forEach((artist, i) => {
+        const li = document.createElement('li');
+        const rank = document.createElement('span');
+        rank.className = 'artist-rank';
+        rank.textContent = String(i + 1).padStart(2, '0');
+        const name = document.createElement('span');
+        name.textContent = artist;
+        li.append(rank, name);
+        artists.appendChild(li);
+    });
+    const history = document.getElementById('music-history');
+    history.replaceChildren();
+    (stats.history || []).forEach(week => {
+        const card = document.createElement('article');
+        card.className = 'music-week history-week';
+        const head = document.createElement('div');
+        head.className = 'music-week-head';
+        const date = document.createElement('span');
+        date.className = 'music-date';
+        date.textContent = week.date;
+        head.appendChild(date);
+        card.appendChild(head);
+        const total = document.createElement('strong');
+        total.className = 'history-total';
+        total.textContent = `${week.minutes} minutes`;
+        card.appendChild(total);
+        if (week.note) {
+            const note = document.createElement('p');
+            note.className = 'history-note';
+            note.textContent = week.note;
+            card.appendChild(note);
+        }
+        const artistList = document.createElement('ol');
+        artistList.className = 'history-artists';
+        (week.artists || []).forEach(artist => {
+            const li = document.createElement('li');
+            li.textContent = artist;
+            artistList.appendChild(li);
+        });
+        card.appendChild(artistList);
+        if (week.extra) {
+            const extra = document.createElement('div');
+            extra.className = 'history-extra';
+            extra.textContent = week.extra;
+            card.appendChild(extra);
+        }
+        history.appendChild(card);
+    });
 }
 loadMusicStats().catch(console.error);

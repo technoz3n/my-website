@@ -1,39 +1,159 @@
 {
-  "featured": {
-    "date": "november [11/16 - 11/21]",
-    "minutes": 874,
-    "toolShare": "29%",
-    "ninetiesMinutes": 328,
-    "note": "spent with artists like slaves on dope and tool",
-    "artists": [
-      "limp bizkit",
-      "rage against the machine",
-      "tool",
-      "the weeknd",
-      "deftones",
-      "pitchshifter",
-      "suicidal tendencies",
-      "heaven pierce her",
-      "dead kennedys",
-      "primer 55"
+    "featured": {
+        "date": "december [12/7 - 12/13]",
+        "minutes": 405,
+        "stats": [
+            {
+                "label": "top song",
+                "value": "pet by a perfect circle"
+            }
+        ],
+        "artists": [
+            "tool",
+            "the weeknd",
+            "limp bizkit",
+            "nine inch nails!",
+            "incubus",
+            "deftones",
+            "a perfect circle",
+            "system of a down",
+            "rage against the machine",
+            "primus"
+        ]
+    },
+    "history": [
+        {
+            "date": "november recap",
+            "minutes": 7027,
+            "note": "deep in the 1990s this week [11/30 - 12/6]",
+            "extra": "7 day listening streak to incubus",
+            "artists": [
+                "tool",
+                "deftones",
+                "rage against the machine",
+                "limp bizkit",
+                "incubus",
+                "primus",
+                "that handsome devil",
+                "system of a down",
+                "a perfect circle",
+                "nine inch nails!"
+            ]
+        },
+        {
+            "date": "november [11/23 - 11/29]",
+            "minutes": 1895,
+            "note": "deep in the 1990s this week",
+            "extra": "listened to deftones 107 minutes more than the average fan",
+            "artists": [
+                "tool",
+                "limp bizkit",
+                "deftones",
+                "bloodhound gang",
+                "suicidal tendencies",
+                "rage against the machine",
+                "system of a down",
+                "pitchshifter",
+                "primer 55",
+                "primus"
+            ]
+        },
+        {
+            "date": "november [11/16 - 11/22]",
+            "minutes": 1332,
+            "note": "22 hours of listening to music this week",
+            "extra": "spent 213 minutes listening to aenima, lateralus, and beauty behind the madness",
+            "artists": [
+                "limp bizkit",
+                "rage against the machine",
+                "tool",
+                "the weeknd",
+                "deftones",
+                "pitchshifter",
+                "suicidal tendencies",
+                "heaven pierce her",
+                "dead kennedys",
+                "primer 55"
+            ]
+        },
+        {
+            "date": "november [11/9 - 11/15]",
+            "minutes": 681,
+            "artists": [
+                "tool",
+                "deftones",
+                "limp bizkit",
+                "rage against the machine",
+                "heaven pierce her",
+                "primer 55",
+                "linkin park",
+                "the weeknd",
+                "pantera",
+                "a perfect circle"
+            ]
+        },
+        {
+            "date": "november [11/2 - 11/8]",
+            "minutes": 2301,
+            "artists": [
+                "tool",
+                "rage against the machine",
+                "the weeknd",
+                "limp bizkit",
+                "heaven pierce her"
+            ]
+        },
+        {
+            "date": "october [10/26 - 11/1]",
+            "minutes": 2881,
+            "artists": [
+                "the weeknd",
+                "tool",
+                "that handsome devil",
+                "deftones",
+                "pitchshifter"
+            ]
+        },
+        {
+            "date": "october [10/19 - 10/25]",
+            "minutes": 1439,
+            "note": "362 minutes across these albums",
+            "artists": [
+                "kiss land",
+                "lateralus",
+                "ultrakill: fraud"
+            ]
+        },
+        {
+            "date": "october [10/12 - 10/18]",
+            "minutes": 800,
+            "note": "226 minutes across these albums",
+            "extra": "172 minutes more than the average fan with the weeknd",
+            "artists": [
+                "ultrakill: infinite hyperdeath",
+                "lateralus",
+                "undertow"
+            ]
+        },
+        {
+            "date": "october [10/5 - 10/11]",
+            "minutes": 816,
+            "note": "deep in the 2000s · 307 minutes with artists such as tool",
+            "extra": "three hours were spent this week with tool",
+            "artists": []
+        },
+        {
+            "date": "september [09/28 - 10/04]",
+            "minutes": 5711,
+            "note": "monthly recap",
+            "extra": "101 minutes listening to ULTRAKILL: FRAUD · replayed In Absentia ΛΟΓΟΣ 6 times",
+            "artists": [
+                "heaven pierce her",
+                "tool",
+                "deftones",
+                "the weeknd",
+                "pitchshifter"
+            ]
+        }
     ]
-  },
-  "history": [
-    {
-      "date": "november [11/9 - 11/15]",
-      "minutes": 681,
-      "artists": [
-        "tool",
-        "deftones",
-        "limp bizkit",
-        "rage against the machine",
-        "heaven pierce her",
-        "primer 55",
-        "linkin park",
-        "the weeknd",
-        "pantera",
-        "a perfect circle"
-      ]
-    }
-  ]
 }
