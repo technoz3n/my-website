@@ -112,7 +112,7 @@ in music, i gravitate toward composition, interesting rhythmic structures, atmos
 **i want things to have a reason to exist**
 
 i also heavily prefer authenticity over recognition
-i'm pretty uninterested in pursuing recgonition for its own sake
+i'm pretty uninterested in pursuing recognition for its own sake
 i enjoy sharing things ive accomplished, and i clearly appreciate when others recognize my work
 but my primary motivation isnt recognition. my experiences with modding communities are particularly revealing
 
