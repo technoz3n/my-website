@@ -1,32 +1,49 @@
 {
     "featured": {
-        "date": "december [12/7 - 12/13]",
-        "minutes": 405,
+        "date": "december as of 12/14",
+        "minutes": 252,
         "stats": [
             {
                 "label": "top song",
-                "value": "pet by a perfect circle"
+                "value": "denial by sevendust (subject to change)"
             }
         ],
         "artists": [
             "tool",
-            "the weeknd",
-            "limp bizkit",
-            "nine inch nails!",
-            "incubus",
-            "deftones",
-            "a perfect circle",
-            "system of a down",
+            "that handsome devil",
             "rage against the machine",
-            "primus"
+            "the weeknd",
+            "primus",
+            "will wood and the tapeworms",
+            "limp bizkit",
+            "sevendust",
+            "a perfect circle",
+            "incubus"
         ]
     },
     "history": [
         {
-            "date": "november recap",
-            "minutes": 7027,
-            "note": "deep in the 1990s on 11/30 - 12/6",
-            "extra": "7 day listening streak to incubus",
+            "date": "december [12/7 - 12/13]",
+            "minutes": 2908,
+            "note": "one day ill hit 3k, also i spent 1,111 (on the DOT!) mins with coal chamber & ratm, other 1990s artists too",
+            "extra": "deep in the 1990s, also apparently listened to drake and the scarring party too",
+            "artists": [
+                "tool",
+                "that handsome devil",
+                "limp bizkit",
+                "deftones",
+                "the weeknd",
+                "rage against the machine",
+                "juke baritone",
+                "will wood and the tapeworms",
+                "primus",
+                "coal chamber"
+            ]
+        },
+        {
+            "date": "december [11/30 - 12/6]",
+            "minutes": 2778,
+            "note": "deep in the 1990s",
             "artists": [
                 "tool",
                 "deftones",
@@ -39,6 +56,13 @@
                 "a perfect circle",
                 "nine inch nails!"
             ]
+        },
+        {
+            "date": "all of november",
+            "minutes": 7027,
+            "note": "roughly 117 hours",
+            "extra": "i think i like music",
+            "artists": []
         },
         {
             "date": "november [11/23 - 11/29]",
