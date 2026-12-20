@@ -1,24 +1,24 @@
 {
     "featured": {
-        "date": "december as of 12/14",
-        "minutes": 252,
+        "date": "december as of 12/19",
+        "minutes": 1273,
         "stats": [
             {
                 "label": "top song",
-                "value": "denial by sevendust (subject to change)"
+                "value": "into the void by nine inch nails"
             }
         ],
         "artists": [
             "tool",
             "that handsome devil",
             "rage against the machine",
-            "the weeknd",
-            "primus",
-            "will wood and the tapeworms",
+            "pitchshifter",
             "limp bizkit",
-            "sevendust",
-            "a perfect circle",
-            "incubus"
+            "nine inch nails",
+            "deftones",
+            "the prodigy",
+            "the weeknd",
+            "system of a down"
         ]
     },
     "history": [
